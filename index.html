@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klassi • Quản lý lớp học</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="klassi.css">
+</head>
+<body><div id="reading"></div>
+<header><div class="wrap bar">
+<a class="logo" href="./index.html"><svg viewBox="0 0 36 36" width="32" fill="currentColor"><rect x="2" y="2" width="10" height="15" rx="5"/><rect x="2" y="19" width="10" height="15" rx="5"/><rect x="13" y="6" width="22" height="10" rx="5" transform="rotate(-31 24 11)"/><rect x="13" y="20" width="22" height="10" rx="5" transform="rotate(31 24 25)"/></svg><span>Klassi<span class="logo-edition">Enterprise</span></span></a>
+<div class="switch"><button data-mode="0">Klassi</button><button data-mode="1">Enterprise</button></div>
+<nav><a class="schools" href="#board">Bảng trắng</a><a href="#features">Tính năng</a><a href="#reviews">Đánh giá</a><a href="#community">Cộng đồng</a><a href="#faq">Hỏi đáp</a></nav>
+<a class="login" href="https://klassi.vn/login">Đăng nhập</a><a class="cta primary"></a><button id="menu" aria-label="Menu"></button>
+</div></header>
+<main>
+<div class="sky"><div class="wrap hero">
+<div><span id="pill"></span><h1></h1><p id="lead"></p>
+<div class="actions"><a class="cta primary"></a><a class="secondary" href="#demo"></a></div>
+</div>
+<div class="scene"><img alt=""></div>
+</div></div><section id="partners" class="wrap"><small>Đối tác giáo dục · Minh họa</small><div id="logos"></div></section>
+<div class="schools">
+<section class="wrap" id="solutions">
+<small>Hệ sinh thái Klassi Enterprise</small>
+<h2>Một tiết học, ba điểm kết nối</h2>
+<div class="triptych">
+<a href="#board"><img loading="lazy" src="school.jpg" alt="Giáo viên chuẩn bị bài giảng"><span>01 &nbsp; / &nbsp; Giáo viên</span><strong>Bảng trắng tương tác ↗</strong></a>
+<a href="#lesson"><img loading="lazy" src="student.jpg" alt="Học sinh làm bài trên máy tính bảng"><span>02 &nbsp; / &nbsp; Học sinh</span><strong>Phản hồi tại lớp ↗</strong></a>
+<a href="#demo"><img loading="lazy" src="staff.jpg" alt="Ban giám hiệu trao đổi về lớp học"><span>03 &nbsp; / &nbsp; Nhà trường</span><strong>Quản lý dạy học ↗</strong></a>
+</div>
+</section>
+<section id="board">
+<div class="wrap"><small>Bảng trắng tương tác</small><h2>Viết lên bảng. Mời cả lớp cùng giải.</h2>
+<p>Dùng chuột hoặc chạm để vẽ trực tiếp lên hình. Mở câu hỏi để thử trả lời như một học sinh.</p>
+<div class="device">
+<div class="tools"><strong>Toán 8 &nbsp; / &nbsp; Hình học</strong>
+<button data-pen="#3158ce" aria-pressed="true">Bút xanh</button><button data-pen="#bb3043" aria-pressed="false">Bút đỏ</button>
+<button id="undo">Hoàn tác</button><button id="erase">Xóa nét</button>
+<button id="ask" aria-expanded="false">Mở câu hỏi</button></div>
+<div class="paper"><div class="drawing">
+<svg viewBox="0 0 900 360" aria-label="Tam giác vuông có hai cạnh góc vuông dài 3 và 4 cm">
+<path d="M290 65V305H610Z" fill="#dfeaff99" stroke="#183a68" stroke-width="4" stroke-linejoin="round"/>
+<path d="M290 280h25v25" fill="none" stroke="#183a68" stroke-width="3"/>
+<g fill="#152c4d" font-size="23" text-anchor="middle"><text x="245" y="197">3 cm</text><text x="450" y="340">4 cm</text><text x="470" y="161" fill="#ac3047" font-size="32">?</text></g>
+</svg>
+<canvas width="1800" height="720" aria-label="Vẽ ghi chú lên bảng hình học"></canvas></div>
+<div id="quiz" hidden><strong>Cạnh huyền dài bao nhiêu?</strong><div><button>5 cm</button><button>6 cm</button><button>7 cm</button></div><p aria-live="polite">Chọn một đáp án</p></div>
+</div></div></div>
+</section>
+<section id="lesson" class="wrap">
+<div><small>Quy trình giảng dạy</small><h2>Từ giáo án đến phản hồi</h2>
+<div class="phases"></div></div>
+<img loading="lazy" src="student.jpg" alt="Học sinh tương tác trong giờ học">
+</section>
+<section id="audience"><div class="wrap"><small>Mô hình triển khai</small><h2>Klassi tại trường của bạn</h2>
+<div id="types"><button>Trường phổ thông</button><button>Trung tâm đào tạo</button><button>Hệ thống nhiều cơ sở</button></div>
+<p aria-live="polite"></p></div></section>
+</div>
+<div id="features"><section id="demo"><div class="wrap stage"><div class="guide"><small></small><h2></h2><p id="intro"></p><div id="tabs"></div><div class="track"></div></div>
+<div class="pad"><div class="work"><div class="toolbar"><i></i><strong id="desk"></strong></div><div class="panel"><div class="between"><strong id="label"></strong><span>Dữ liệu mẫu</span></div><h3></h3><div id="rows"></div><p id="result" aria-live="polite"></p></div></div></div></div></section></div>
+<section id="ai" class="wrap"><img src="student.jpg" alt="Học sinh ôn hình học trên máy tính bảng" loading="lazy"><div><small>Klassi AI</small><h2>Biến tài liệu lớp thành bài ôn tập</h2><p>Soạn câu hỏi từ bài giảng, tạo video mô phỏng và giúp học sinh ôn lại kiến thức sau giờ học.</p><div id="prompt"><button>Soạn câu hỏi</button><button>Gợi ý ôn tập</button><p aria-live="polite"></p></div><a href="https://klassi.vn/class-ai">Khám phá Klassi AI →</a></div></section>
+<section class="wrap" id="reviews">
+<small>Đánh giá · Số liệu minh họa</small><h2></h2>
+<div class="ratings"></div>
+</section>
+<section id="comments"><div class="wrap">
+<small>Câu chuyện người dùng · Minh họa</small>
+<h2></h2>
+<figure aria-live="polite"><blockquote></blockquote><figcaption></figcaption></figure>
+<div class="controls"><button aria-label="Nhận xét trước"></button><span></span><button aria-label="Nhận xét sau"></button></div>
+</div></section>
+<section id="community" class="wrap"><div><small>Cộng đồng Klassi</small><h2></h2><p></p><a class="primary" href="https://klassi.vn/contact">Liên hệ tham gia ↗</a></div><aside></aside></section>
+<section class="wrap" id="faq"><small>Hỏi đáp</small><h2>Câu hỏi thường gặp</h2><div id="questions"></div></section>
+<section class="sky" id="consultation"><h2 id="end"></h2>
+<p class="schools">Chia sẻ số lớp, thiết bị hiện có và nhu cầu của trường để đội ngũ Klassi tư vấn phương án triển khai.</p>
+<div class="contact-options"><a class="cta primary"></a><a class="schools email" href="mailto:hello@klassi.vn?subject=T%C6%B0%20v%E1%BA%A5n%20Klassi%20Enterprise">hello@klassi.vn</a></div></section>
+</main>
+<footer class="wrap"><a href="https://klassi.vn/tutors">Tìm giáo viên</a><a href="https://klassi.vn/pricing">Bảng giá</a><a href="https://klassi.vn/privacy">Quyền riêng tư</a><strong>Klassi © 2026</strong><a href="https://klassi.vn/help/vi/">Hướng dẫn</a><a href="https://klassi.vn/contact">Liên hệ</a><a href="#">Về đầu trang ↑</a></footer>
+<script src="icons.js"></script><script src="app.js"></script><script src="motion.js"></script>
+</body></html>
