@@ -225,7 +225,7 @@ body:not(.enterprise) .ratings>div:nth-child(3){background:#e2f7ee}
 #comments{position:relative;overflow:hidden;background:#302576;color:white}
 #comments .wrap{position:relative}
 #comments:before{content:'“';position:absolute;font:bold 460px Georgia;top:-45px;left:3%;opacity:.09}
-body:not(.enterprise) #comments :is(small,figcaption,figcaption strong){color:#f2efff}
+
 .enterprise #comments{color:var(--ink)}
 #community{position:relative;overflow:hidden;isolation:isolate}
 #community:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#281c73 8%,#392796f5 39%,transparent 90%),url(class.jpg) right center/65% auto no-repeat}

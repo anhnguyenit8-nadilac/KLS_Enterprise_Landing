@@ -89,3 +89,37 @@ body:not(.enterprise){
 @media(max-width:370px){
   body:not(.enterprise) .actions a{font-size:12px;padding:9px 8px}
 }
+
+/* Keep the reading elephant alongside the classroom stories only. */
+.story-mascot{display:none}
+body:not(.enterprise) #comments{
+  background:linear-gradient(110deg,#f9f9ff,#f2ebfd 75%);
+  color:var(--ink);
+  text-align:left;
+  &::before{content:none}
+  & .wrap{padding-right:min(32vw,410px)}
+  & .story-mascot{
+    display:block;position:absolute;right:0;top:50%;transform:translateY(-50%);
+    height:100%;width:min(30vw,380px);
+    background:url(story.jpg) right center/auto 100% no-repeat;
+    border-radius:24px;
+    mask-image:linear-gradient(90deg,transparent,#000 12%);
+    pointer-events:none;
+  }
+  & small{color:var(--brand)}
+  & h2{margin-bottom:24px}
+  & figure{margin:0}
+  & blockquote{font-size:clamp(20px,1.8vw,26px);text-wrap:pretty;line-height:1.55}
+  & figcaption,& .controls{justify-content:flex-start;color:var(--muted)}
+  & figcaption strong{color:var(--ink)}
+}
+@media(max-width:760px){
+  body:not(.enterprise) #comments{
+    & .wrap{padding-right:0}
+    & small{font-size:11px;letter-spacing:1px;max-width:65%}
+    & h2{max-width:64%;margin-bottom:30px}
+    & .story-mascot{top:-14px;transform:none;width:34%;height:min(36vw,145px);background-size:auto 100%}
+    & blockquote{font-size:18px}
+    & .controls{justify-content:center}
+  }
+}
